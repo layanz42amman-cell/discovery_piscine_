@@ -2,7 +2,7 @@
 
 numbers = [2, 8, 9, 48, 8, 22, -12, 2]
 
-print("Original list:", numbers)
+print(numbers)
 
 new_list = []
 
@@ -10,6 +10,6 @@ for number in numbers:
     if number > 5:
         new_list.append(number + 2)
 
-new_set = set(new_list)
+new_set = dict.fromkeys(new_list)
 
-print(new_set)
+print("{" + ", ".join(map(str, new_set)) + "}")
